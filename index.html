@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACK CUT BARBER</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#090909;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+background:
+linear-gradient(to bottom, rgba(0,0,0,.65), rgba(0,0,0,.9)),
+url('https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.card{
+background:#111111;
+border:1px solid #222;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 40px rgba(255,255,255,.08);
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.gallery img{
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="fixed w-full z-50 bg-black/50 backdrop-blur-lg border-b border-zinc-800">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
+
+<h1 class="text-3xl font-black tracking-wide">
+BLACK CUT
+</h1>
+
+<div class="hidden md:flex gap-8 font-medium">
+
+<a href="#inicio" class="hover:text-yellow-400 transition">Inicio</a>
+<a href="#servicios" class="hover:text-yellow-400 transition">Servicios</a>
+<a href="#galeria" class="hover:text-yellow-400 transition">Galería</a>
+<a href="#productos" class="hover:text-yellow-400 transition">Productos</a>
+<a href="#contacto" class="hover:text-yellow-400 transition">Contacto</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section id="inicio" class="hero min-h-screen flex items-center">
+
+<div class="max-w-7xl mx-auto px-6 py-32">
+
+<div class="max-w-3xl fade">
+
+<p class="text-yellow-400 tracking-[5px] text-xl mb-6">
+BARBERÍA PREMIUM
+</p>
+
+<h1 class="text-6xl md:text-8xl font-black leading-tight mb-8">
+ESTILO,
+DETALLE
+Y PRESENCIA
+</h1>
+
+<p class="text-zinc-300 text-xl leading-relaxed mb-10">
+Cortes modernos, fades premium y atención profesional en una experiencia diseñada para destacar tu estilo.
+</p>
+
+<div class="flex flex-wrap gap-5">
+
+<a href="#servicios"
+class="bg-yellow-400 text-black px-10 py-5 rounded-full font-bold hover:scale-105 transition">
+
+Ver servicios
+
+</a>
+
+<a href="#contacto"
+class="border border-white px-10 py-5 rounded-full font-bold hover:bg-white hover:text-black transition">
+
+Agendar cita
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="py-24 px-6 bg-[#0d0d0d]">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-10 text-center">
+
+<div class="fade">
+<h2 class="text-6xl font-black text-yellow-400">+3K</h2>
+<p class="text-zinc-400 mt-4">Clientes satisfechos</p>
+</div>
+
+<div class="fade">
+<h2 class="text-6xl font-black text-yellow-400">4.9★</h2>
+<p class="text-zinc-400 mt-4">Calificación promedio</p>
+</div>
+
+<div class="fade">
+<h2 class="text-6xl font-black text-yellow-400">+8</h2>
+<p class="text-zinc-400 mt-4">Barberos profesionales</p>
+</div>
+
+<div class="fade">
+<h2 class="text-6xl font-black text-yellow-400">24H</h2>
+<p class="text-zinc-400 mt-4">Reservaciones online</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICIOS -->
+
+<section id="servicios" class="py-28 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black text-center mb-20 fade">
+SERVICIOS
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1974&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-3xl font-bold mb-4">
+Fade Premium
+</h3>
+
+<p class="text-zinc-400 mb-6">
+Corte moderno con acabado profesional.
+</p>
+
+<h4 class="text-4xl font-black text-yellow-400 mb-6">
+$250
+</h4>
+
+<button
+onclick="alert('Cita reservada correctamente')"
+class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+
+Reservar cita
+
+</button>
+
+</div>
+
+</div>
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1974&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-3xl font-bold mb-4">
+Barba Premium
+</h3>
+
+<p class="text-zinc-400 mb-6">
+Perfilado y cuidado completo de barba.
+</p>
+
+<h4 class="text-4xl font-black text-yellow-400 mb-6">
+$180
+</h4>
+
+<button
+onclick="alert('Cita reservada correctamente')"
+class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+
+Reservar cita
+
+</button>
+
+</div>
+
+</div>
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1974&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-3xl font-bold mb-4">
+Paquete Completo
+</h3>
+
+<p class="text-zinc-400 mb-6">
+Corte + barba + lavado premium.
+</p>
+
+<h4 class="text-4xl font-black text-yellow-400 mb-6">
+$399
+</h4>
+
+<button
+onclick="alert('Cita reservada correctamente')"
+class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+
+Reservar cita
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria" class="py-28 px-6 bg-[#0d0d0d]">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black text-center mb-20 fade">
+GALERÍA
+</h2>
+
+<div class="gallery grid md:grid-cols-3 gap-6">
+
+<img src="https://images.unsplash.com/photo-1521498542256-5aeb47ba2b36?q=80&w=2070&auto=format&fit=crop"
+class="rounded-3xl h-80 object-cover w-full fade">
+
+<img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?q=80&w=1974&auto=format&fit=crop"
+class="rounded-3xl h-80 object-cover w-full fade">
+
+<img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2070&auto=format&fit=crop"
+class="rounded-3xl h-80 object-cover w-full fade">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos" class="py-28 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-5xl font-black text-center mb-20 fade">
+PRODUCTOS
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?q=80&w=1974&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-2xl font-bold mb-4">
+Pomada Premium
+</h3>
+
+<p class="text-zinc-400 mb-5">
+Fijación profesional con acabado mate.
+</p>
+
+<h4 class="text-3xl font-black text-yellow-400 mb-6">
+$299
+</h4>
+
+<button class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+Comprar
+</button>
+
+</div>
+
+</div>
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1974&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-2xl font-bold mb-4">
+Aceite para Barba
+</h3>
+
+<p class="text-zinc-400 mb-5">
+Hidratación y brillo premium.
+</p>
+
+<h4 class="text-3xl font-black text-yellow-400 mb-6">
+$249
+</h4>
+
+<button class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+Comprar
+</button>
+
+</div>
+
+</div>
+
+<div class="card rounded-3xl overflow-hidden fade">
+
+<img src="https://images.unsplash.com/photo-1519500528352-2d1460418d41?q=80&w=2070&auto=format&fit=crop"
+class="w-full h-72 object-cover">
+
+<div class="p-8">
+
+<h3 class="text-2xl font-bold mb-4">
+Kit Barber
+</h3>
+
+<p class="text-zinc-400 mb-5">
+Kit completo de cuidado personal.
+</p>
+
+<h4 class="text-3xl font-black text-yellow-400 mb-6">
+$699
+</h4>
+
+<button class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold hover:scale-105 transition">
+Comprar
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="py-28 px-6 bg-[#0d0d0d]">
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+<div class="fade">
+
+<h2 class="text-5xl font-black mb-10">
+CONTACTO
+</h2>
+
+<div class="space-y-5 text-zinc-300 text-lg mb-10">
+
+<p>📍 Oaxaca, México</p>
+<p>📞 +52 951 000 0000</p>
+<p>✉ contacto@blackcut.com</p>
+<p>🕒 Lun - Sáb / 10AM - 9PM</p>
+
+</div>
+
+<form class="space-y-5">
+
+<input
+required
+placeholder="Nombre"
+class="w-full bg-[#111] border border-zinc-700 rounded-2xl px-6 py-5 outline-none">
+
+<input
+required
+placeholder="Teléfono"
+class="w-full bg-[#111] border border-zinc-700 rounded-2xl px-6 py-5 outline-none">
+
+<textarea
+required
+placeholder="Mensaje"
+rows="5"
+class="w-full bg-[#111] border border-zinc-700 rounded-2xl px-6 py-5 outline-none"></textarea>
+
+<button
+class="bg-yellow-400 text-black px-10 py-5 rounded-2xl font-bold hover:scale-105 transition">
+
+Enviar
+
+</button>
+
+</form>
+
+</div>
+
+<div class="overflow-hidden rounded-3xl border border-zinc-800 h-[500px] fade">
+
+<iframe
+src="https://maps.google.com/maps?q=Oaxaca&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="100%"
+style="border:0;">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="border-t border-zinc-800 py-12 text-center bg-black">
+
+<h2 class="text-4xl font-black text-yellow-400 mb-4">
+BLACK CUT
+</h2>
+
+<p class="text-zinc-500">
+© 2026 Todos los derechos reservados
+</p>
+
+</footer>
+
+<script>
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+
+});
+
+});
+
+document.querySelectorAll('.fade').forEach(el => {
+observer.observe(el);
+});
+
+document.querySelector('form').addEventListener('submit', function(e){
+
+e.preventDefault();
+alert('Formulario enviado correctamente');
+
+});
+
+</script>
+
+</body>
+</html>
+```
